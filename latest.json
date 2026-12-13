@@ -1,8 +1,8 @@
 {
-  "versionName": "0.3.1",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/Deeper1deep/GameDesk-Updates/releases/download/v0.3.1/GameDesk-0.3.1.apk",
-  "sha256": "ffc8b236062e3d68b55b7bb60e499b7d4579e930bbc2e892398aa4b837277131",
-  "sizeBytes": 2164575,
+  "versionName": "0.3.2",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/Deeper1deep/GameDesk-Updates/releases/download/v0.3.2/GameDesk-0.3.2.apk",
+  "sha256": "487668ca63d1ff9bc216b23a41f40d80a2882db2d88268779b40669ed6aac1b9",
+  "sizeBytes": 2167811,
   "signingCertSha256": "f5d511ba1ff6588b7256420902b50f0e50f69ff5f18470e8c23778ef965d0c0b"
 }
